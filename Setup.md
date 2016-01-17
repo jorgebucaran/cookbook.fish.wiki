@@ -41,6 +41,12 @@ Congratulations! You have reached the end of the setup.
 
 
 
+<p align=right>
+<strong><sub><a href="#">TOP</a></sub></strong>
+</p>
+
+
+
 [get-linux]: http://lifehacker.com/5778882/getting-started-with-linux-the-complete-guide
 [get-osx]: http://www.apple.com/osx/
 [term.app]: https://en.wikipedia.org/wiki/Terminal_(OS_X)
