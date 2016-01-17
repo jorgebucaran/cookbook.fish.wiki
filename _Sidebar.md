@@ -1,4 +1,4 @@
-<strong><sub>[[HOME]]</sub></strong> ·
+<strong><sub>[[HOME]]</sub></strong> <sub>·</sub>
 <strong><sub>[[ABOUT]]</sub></strong>
 
 
