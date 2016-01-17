@@ -1,5 +1,5 @@
 <strong><sub>[[HOME]]</sub></strong>
-+ [[About]]
+<strong><sub>[[ABOUT]]</sub></strong>
 
 
 <strong><sub>INTRO</sub></strong>
