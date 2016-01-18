@@ -4,7 +4,7 @@
 
 ## Contents
 1. [What do you need?](#what-do-you-need)
-2. [What is a Terminal Emulator?](#what-is-a-terminal-emulator)
+2. [What is a terminal emulator?](#what-is-a-terminal-emulator)
 3. [Further Reading](#further-reading)
 
 
