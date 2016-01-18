@@ -1,6 +1,6 @@
 
 
-> [[Home]] ▸ **Setup**
+> [[Home]] ▸ Intro ▸ **Setup**
 
 ## Contents
 1. [What do you need?](#what-do-you-need)
