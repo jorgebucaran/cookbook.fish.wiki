@@ -60,7 +60,6 @@ In the [next]() section, you will learn how to download and switch your default 
 
 + [Why is a virtual terminal “virtual”, and what/why/where is the “real” terminal?][1]
 + [What is the exact difference between a 'terminal', a 'shell', a 'tty' and a 'console'?][2]
-+ [Original article by Axel Liljencrantz, introducing the Fish shell in 2005][3]
 
 
 [terminal]: https://en.wikipedia.org/wiki/Computer_terminal
@@ -82,4 +81,3 @@ In the [next]() section, you will learn how to download and switch your default 
 
 [1]: http://askubuntu.com/questions/14284/why-is-a-virtual-terminal-virtual-and-what-why-where-is-the-real-terminal
 [2]: http://unix.stackexchange.com/questions/4126/what-is-the-exact-difference-between-a-terminal-a-shell-a-tty-and-a-con
-[3]: http://lwn.net/Articles/136232/
