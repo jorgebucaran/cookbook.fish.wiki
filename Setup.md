@@ -5,6 +5,7 @@
 ## Contents
 1. [What do you need?](#what-do-you-need)
 2. [What is a terminal emulator?](#what-is-a-terminal-emulator)
+3. [Further reading](#further-reading)
 
 
 This manuscript targets absolute shell beginners, but there are a few things the author has taken for granted. If you are unsure about your environment setup or would like to review a bit about terminal miscellanea, keep reading.
@@ -21,17 +22,16 @@ For example, OS X ships with [Terminal.app][term.app] by default, but there are 
 
 ![](https://cloud.githubusercontent.com/assets/8317250/12356378/bc2f8d08-bbe5-11e5-8e4f-e52280d53c69.png)
 
-I am on OS X, but I use [iTerm 2][iterm] because it has great support for Powerline [patched fonts][fonts] and I enjoy customizing my prompt like this.
-
-![](https://cloud.githubusercontent.com/assets/8317250/12393972/628bcd9e-be3c-11e5-8602-4be2618ea1e0.png)
-
 If you are on Linux, your default terminal program depends on your distribution and desktop environment, but chances are it looks almost the same as the one in the picture above.
+
+I am on OS X, but I use [iTerm 2][iterm] because it has great support for Powerline [patched fonts][fonts] and I enjoy customizing my prompt.
+
+![jan 18 2016 23 40](https://cloud.githubusercontent.com/assets/8317250/12394048/d4246ac4-be3c-11e5-90eb-49199c9bf716.gif)
 
 Are we done yet? Almost. Keep reading to find out what a terminal _emulator_ is anyway.
 
 
 ### What is a terminal emulator?
-
 
 Similar to how emulators for Atari® or GameBoy® emulate a game console, a [terminal emulator][term-emulator] emulates a _[terminal][term]_. You rarely see one these days, but here is one.
 
@@ -44,11 +44,18 @@ Look familiar? Based in even older devices known as a [teletypes][tty], these co
 Congratulations! You have reached the end of the setup.
 
 
+### Further Reading
+
++ [UNIX Operating System][1]
++ [Teleprinters][2]
+
 
 <p align=right>
 <strong><sub><a href="#">TOP</a></sub></strong>
 </p>
 
+[1]: https://simple.wikipedia.org/wiki/UNIX
+[2]: https://en.wikipedia.org/wiki/Teleprinter
 
 
 [get-linux]: http://lifehacker.com/5778882/getting-started-with-linux-the-complete-guide
