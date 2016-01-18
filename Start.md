@@ -26,22 +26,13 @@ Briefly introduced in the last section, a terminal is short for terminal emulato
 
 The shell is a program used to manipulate files and run other programs in UNIX. The shell communicates with a terminal, for example, a remote server around the world or a virtual terminal like `/dev/tty`, which is how the operating system represents _your_ terminal. 
 
-When you open your terminal emulator, this is terminal the emulators connects to.
+When you open your terminal emulator, this is terminal the emulator connects to. Purists may find definition imperfect, but it works for the most part.
 
-![2](https://cloud.githubusercontent.com/assets/8317250/12390869/01b94b5a-be27-11e5-9f12-00f95b21495d.gif)
+Several shell programs exist. The default shell on Linux and OS X is [Bash][bash], this stands for _Bourne again shell_, and it was introduced in 1989 by Brian Fox as the GNU version of Stephen R. Bourne's original, long-time de facto, still widely available, one and only [**sh**][sh].
 
+Other well-known shells, in no particular order, are [Csh][csh], [Ash][ash], [Ksh], the very popular [Zsh][zsh] and the leading star of this document, [Fish][fish], the friendly interactive shell. 
 
-This definition is not perfect, but it works for the most part.
-
-Several shell programs exist. The default shell on Linux and OS X is [Bash][bash], which stands for _Bourne again shell_, introduced in 1989 by Brian Fox as the GNU version of Stephen R. Bourne's original, long-time de facto UNIX shell `sh`.
-
- Bash being arguably the most common used shell today. Other shells, in no particular order, includes Bourne Shell, C-shell, Dash, Tsch, Ksh, and the increasingly popular zsh. There are many more.
-
-The shell provides you with an interface to the UNIX system. It gathers input from you and executes programs based on that input. When a program finishes executing, it displays that program's output.
-
-
-A shell is the primary interface that users see when they log in, whose primary purpose is to start other programs. (I don't know whether the original metaphor is that the shell is the home environment for the user, or that the shell is what other programs are running in.)
-
+Other more recent shells worth mentioning are [Elvish][elvish] and [Oh][oh]. Maybe someone will write a book about them someday.
 
 
 ### Read, eval, print, and loop
@@ -57,6 +48,16 @@ Your terminal is a complex piece of software, but at its core is a
 
 
 [terminal]: https://en.wikipedia.org/wiki/Computer_terminal
+[sh]: https://en.wikipedia.org/wiki/Bourne_shell
+[csh]: https://en.wikipedia.org/wiki/C_shell
+[ksh]: http://www.kornshell.com/
+[zsh]: https://en.wikipedia.org/wiki/Z_shell
+[ash]: https://en.wikipedia.org/wiki/Almquist_shell
+
+
+[oh]: https://github.com/michaelmacinnis/oh
+[elvish]: https://github.com/elves/elvish
+
 
 [1]: http://askubuntu.com/questions/14284/why-is-a-virtual-terminal-virtual-and-what-why-where-is-the-real-terminal
 [2]: http://unix.stackexchange.com/questions/4126/what-is-the-exact-difference-between-a-terminal-a-shell-a-tty-and-a-con
