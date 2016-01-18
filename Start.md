@@ -3,18 +3,17 @@
 ## Contents
 1. [The Terminal Window](#the-terminal-window)
 2. [The Shell](#the-shell)
-3. [Login/Non-Login + Interactive/Non-Interactive Shells][_
-4. [Read, eval, print and loop](#read-eval-print-and-loop)
-5. [Further Reading](#further-reading)
+3. [Shell Modes](#shell-modes)
+4. [Further Reading](#further-reading)
 
 
 ### The Terminal Window
 
 The terminal is a dark and lugubrious place. This is not because of its mysterious ways, but because developers gravitate toward darker window backgrounds. Here is mine at the time of this writing.
 
-![1](https://cloud.githubusercontent.com/assets/8317250/12378535/cbfdd074-bd83-11e5-8c55-419fdbf97798.gif)
+![](https://cloud.githubusercontent.com/assets/8317250/12378535/cbfdd074-bd83-11e5-8c55-419fdbf97798.gif)
 
-You can configure your terminal program to show you a different background color if you like. On OS X, access your terminal settings by pressing <kbd>⌘</kbd>+<kbd>,</kbd> select the Profiles tab and modify the Background under _Colors & Effects_. On Linux, if you are using the Gnome Desktop Environment, you can press <kbd>Ctrl</kbd>+<kbd>E</kbd>+<kbd>O</kbd> to access your terminal profile settings directly. 
+You can configure your terminal program to show you a different background color if you like. On OS X, access your terminal settings by pressing <kbd>⌘</kbd> + <kbd>,</kbd> select the Profiles tab and modify the Background under _Colors & Effects_. On Linux, if you are using the Gnome Desktop Environment, you can press <kbd>Ctrl</kbd> + <kbd>E</kbd> + <kbd>O</kbd> to access your terminal profile settings directly. 
 
 Briefly introduced in the last section, a terminal is short for terminal emulator in UNIX-speak. A terminal emulator typically has a graphical user interface and can manage multiple shell _sessions_ simultaneously, making it simple to switch between the shell and other running applications. The terminal emulator is also responsible for translating user input into _control sequences_ the shell can process.
 
@@ -32,12 +31,30 @@ Several shell programs exist. The default shell on Linux and OS X is [Bash][bash
 
 Other well-known shells, are [ash][ash], [csh][csh], [ksh], the very popular [zsh][zsh] and the leading star of this document, [Fish][fish], the friendly interactive shell. 
 
-### Login/Non-Login + Interactive/Non-Interactive Shells
 
+### Shell Modes
 
-### Read, eval, print, and loop
+Shells can start in different modes. 
 
-Your terminal is a complex piece of software, but at its core is a 
++ **Interactive**, basically a read-eval-print loop or [REPL[repl], is the shell mode where you enter commands and the shell reads them producing some output. 
+
+![](https://cloud.githubusercontent.com/assets/8317250/12393121/fbe8a788-be36-11e5-84c6-e213ce899238.gif)
+
+**Non-interactive**, usually a _sub shell_ run from within another shell or automated process. That shell is normally a non-login shell, because the calling user has already logged in. A shell running a script is always a non-interactive shell, but the script can emulate an interactive shell by prompting the user to input values.
+
+<sub>[Definition](http://unix.stackexchange.com/a/170499/90327) by chaos from [Unix & Linux Stack Exchange](http://unix.stackexchange.com/)</sub>
+
+![](https://cloud.githubusercontent.com/assets/8317250/12393073/baa95448-be36-11e5-8cd4-dad92c9d30e9.gif)
+
+**Login**, like the name suggests, this shell requires a username and password.
+
+![jan 18 2016 23 02](https://cloud.githubusercontent.com/assets/8317250/12393200/95ce7d3c-be37-11e5-8295-8d09ab9f501b.gif)
+
+**Non-login**, is shell most often used after you have logged into your system. Both interactive or non-interactive shells are also non-login.
+
+When you create a new terminal window what you see is an _interactive_, _non-login_ shell. Conversely, when you log into your OS X or Linux system and type your username and password, this creates a _login_, _non-interactive_ shell that starts the desktop environment.
+
+When you `ssh` to a server, this starts a _login_, _interactive_ shell too.
 
 
 ### Further Reading
@@ -60,9 +77,7 @@ Your terminal is a complex piece of software, but at its core is a
 
 [fish]: https://en.wikipedia.org/wiki/Friendly_interactive_shell
 
-[oh]: https://github.com/michaelmacinnis/oh
-[elvish]: https://github.com/elves/elvish
-
+[repl]: https://en.wikipedia.org/wiki/Read%E2%80%93eval%E2%80%93print_loop
 
 [1]: http://askubuntu.com/questions/14284/why-is-a-virtual-terminal-virtual-and-what-why-where-is-the-real-terminal
 [2]: http://unix.stackexchange.com/questions/4126/what-is-the-exact-difference-between-a-terminal-a-shell-a-tty-and-a-con
