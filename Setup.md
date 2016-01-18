@@ -1,6 +1,6 @@
 
 
-> [[Home]] ▸ Intro ▸ **Setup**
+> [[Home]] ▸ Start ▸ **Setup**
 
 ## Contents
 1. [What do you need?](#what-do-you-need)
@@ -20,6 +20,10 @@ The last thing you need is a [terminal emulator][term-emulator]. If you are usin
 For example, OS X ships with [Terminal.app][term.app] by default, but there are [other](https://en.wikipedia.org/wiki/List_of_terminal_emulators#Mac_OS_X) options if you are so inclined.
 
 ![](https://cloud.githubusercontent.com/assets/8317250/12356378/bc2f8d08-bbe5-11e5-8e4f-e52280d53c69.png)
+
+I am on OS X, but I use [iTerm 2][iterm] because it has great support for Powerline [patched fonts][fonts] and I enjoy customizing my prompt like this.
+
+![](https://cloud.githubusercontent.com/assets/8317250/12393972/628bcd9e-be3c-11e5-8602-4be2618ea1e0.png)
 
 If you are on Linux, your default terminal program depends on your distribution and desktop environment, but chances are it looks almost the same as the one in the picture above.
 
@@ -54,7 +58,7 @@ Congratulations! You have reached the end of the setup.
 [search]: https://duckduckgo.com/?q=running+a+unix+shell+on+windows
 [answer]: https://github.com/fish-shell/fish-shell/issues/319#issuecomment-22808762
 [fish-shell]: https://github.com/fish-shell/fish-shell/issues
-
+[fonts]: https://github.com/powerline/fonts
 [term-emulator]: https://en.wikipedia.org/wiki/Terminal_emulator
 [term]: https://en.wikipedia.org/wiki/VT100
 [tty]: https://en.wikipedia.org/wiki/Teleprinter
