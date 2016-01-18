@@ -37,14 +37,6 @@ Other well-known shells, are [ash][ash], [csh][csh], [ksh], the very popular [zs
 Shells can start in different modes. 
 
 + **Interactive**, basically a read-eval-print loop or [REPL][repl], is the shell mode where you can enter commands and the shell will read them each at a time producing some output possibly. When you create a new terminal window, what you see is an _interactive_, _non-login_ shell. Non-login because you are _already_ logged into your system.
-```
-echo hello!
-hello!
-ls
-...
-cat script.sh
-...
-```
 
 ![](https://cloud.githubusercontent.com/assets/8317250/12393121/fbe8a788-be36-11e5-84c6-e213ce899238.gif)
 
@@ -52,33 +44,14 @@ cat script.sh
 
 <sub>[Definition](http://unix.stackexchange.com/a/170499/90327) by chaos from [Unix & Linux Stack Exchange](http://unix.stackexchange.com/)</sub>
 
-```
-cat > script.sh
-echo 1
-echo 2
-echo 3
-^+D
-sh script.sh
-1
-2
-3
-```
 
 ![](https://cloud.githubusercontent.com/assets/8317250/12393073/baa95448-be36-11e5-8cd4-dad92c9d30e9.gif)
 
-**Login**, like the name suggests, this shell requires a username and password. When you first log into your system and type your username and password, this creates a _login_, _non-interactive_ shell that starts the desktop environment. When you `ssh` to a server, this starts a _login_, _interactive_ shell too. In the following example, I start a new interactive, login shell by authenticating my username with [`su`]().
-
-```
-su - <username>
-Password:****
-$ 
-```
+**Login**, like the name suggests, this shell requires a username and password. When you first log into your system and type your username and password, this creates a _login_, _non-interactive_ shell that starts the desktop environment. When you `ssh` to a server, this starts a _login_, _interactive_ shell too. In the following example, I start a new interactive, login shell by authenticating my username with [`su`][su].
 
 ![jan 18 2016 23 02](https://cloud.githubusercontent.com/assets/8317250/12393200/95ce7d3c-be37-11e5-8295-8d09ab9f501b.gif)
 
-**Non-login**, is the most often used shell once you have logged into your system. Both interactive or non-interactive shells are often non-login.
-
-
+**Non-login**, is the most commonly used shell once you have logged into your system. Both interactive or non-interactive shells are also often non-login. Exclusing the Login shell example above, all other examples seen so far are non-login shells.
 
 
 ### Further Reading
