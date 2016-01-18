@@ -4,8 +4,8 @@
 
 ## Contents
 1. [What do you need?](#what-do-you-need)
-2. [What is a terminal emulator?](#what-is-a-terminal-emulator)
-3. [Further reading](#further-reading)
+2. [What is a Terminal Emulator?](#what-is-a-terminal-emulator)
+3. [Further Reading](#further-reading)
 
 
 This manuscript targets absolute shell beginners, but there are a few things the author has taken for granted. If you are unsure about your environment setup or would like to review a bit about terminal miscellanea, keep reading.
