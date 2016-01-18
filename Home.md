@@ -1,4 +1,4 @@
-**The Art of Fishing** is an introduction to UNIX using the amazing [Fish Shell](https://github.com/fish-shell/fish-shell).
+**The Art of Fishing** is an introduction to UNIX an the amazing [Fish Shell](https://github.com/fish-shell/fish-shell).
 
 Maybe you meet the shell only every now and then or have always been a bit confused about what _shells_ even are. Maybe you've read plenty, but still don't have a clear concept of where they fit into the scheme of things.
 
