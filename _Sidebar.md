@@ -2,7 +2,7 @@
 <strong><sub>[[ABOUT]]</sub></strong>
 
 
-<strong><sub>INTRO</sub></strong>
+<strong><sub>START</sub></strong>
 
 1. [[Setup]]
-2. [[Start]]
+2. [[Intro]]
