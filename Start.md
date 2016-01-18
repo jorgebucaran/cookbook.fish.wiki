@@ -47,11 +47,13 @@ Shells can start in different modes.
 
 ![](https://cloud.githubusercontent.com/assets/8317250/12393073/baa95448-be36-11e5-8cd4-dad92c9d30e9.gif)
 
-**Login**, like the name suggests, this shell requires a username and password. When you first log into your system and type your username and password, this creates a _login_, _non-interactive_ shell that starts the desktop environment. When you `ssh` to a server, this starts a _login_, _interactive_ shell too. In the following example, I start a new interactive, login shell by authenticating my username with [`su`][su].
+**Login**, like the name suggests, this shell requires a username and password. When you first log into your system and type your username and password, this creates a _login_, _non-interactive_ shell that starts the desktop environment. When you `ssh` to a server, this starts a _login_, _interactive_ shell. In the following example, I start a new interactive, login shell by authenticating my username with [`su`][su].
 
 ![jan 18 2016 23 02](https://cloud.githubusercontent.com/assets/8317250/12393200/95ce7d3c-be37-11e5-8295-8d09ab9f501b.gif)
 
-**Non-login**, is the most commonly used shell once you have logged into your system. Both interactive or non-interactive shells are also often non-login. Exclusing the Login shell example above, all other examples seen so far are non-login shells.
+**Non-login**, is the most commonly used shell once you have logged into your system. Both interactive or non-interactive shells are also often non-login. Excluding the Login shell example above, all other examples seen so far are non-login shells.
+
+In the [next]() section, you will learn how to download and switch your default shell to Fish.
 
 
 ### Further Reading
@@ -59,11 +61,6 @@ Shells can start in different modes.
 + [Why is a virtual terminal “virtual”, and what/why/where is the “real” terminal?][1]
 + [What is the exact difference between a 'terminal', a 'shell', a 'tty' and a 'console'?][2]
 + [Original article by Axel Liljencrantz, introducing the Fish shell in 2005][3]
-
-
-<p align=right>
-<strong><sub><a href="#">TOP</a></sub></strong>
-</p>
 
 
 [terminal]: https://en.wikipedia.org/wiki/Computer_terminal
