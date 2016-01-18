@@ -18,7 +18,7 @@ You can configure your terminal program to show you a different background color
 
 Briefly introduced in the last section, a terminal is short for terminal emulator. A terminal emulator typically has a graphical user interface and can manage multiple shell _sessions_ simultaneously, making it simple to switch between the shell and other running applications. The terminal emulator is also responsible for translating user input into _control sequences_ the shell is able to process.
 
-<kbd>Left</kbd> → `\e[D` → move left
+<kbd>Left</kbd> → `\e[D` → 'backward-char' → move left
 
 <sub>[Example](http://unix.stackexchange.com/a/4132/90327) by Gilles from [Unix & Linux Stack Exchange](http://unix.stackexchange.com/)</sub>
 
