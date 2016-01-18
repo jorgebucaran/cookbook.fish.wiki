@@ -37,7 +37,6 @@ Other well-known shells, are [ash][ash], [csh][csh], [ksh], the very popular [zs
 Shells can start in different modes. 
 
 + **Interactive**, basically a read-eval-print loop or [REPL][repl], is the shell mode where you can enter commands and the shell will read them each at a time producing some output possibly. When you create a new terminal window, what you see is an _interactive_, _non-login_ shell. Non-login because you are _already_ logged into your system.
-
 ```
 echo hello!
 hello!
