@@ -26,7 +26,7 @@ Briefly introduced in the last section, a terminal is short for terminal emulato
 
 The shell is a program used to manipulate files and run other programs in UNIX. The shell communicates with a terminal, for example, a remote server around the world or a virtual terminal like `/dev/tty`, which is how the operating system represents _your_ terminal. 
 
-When you open your terminal window, this is the terminal you see and interact with by default. Purists may find this definition imperfect, but it works for the most part.
+When you open your terminal window, this is the terminal you see and interact with. Purists may find this definition imperfect, but it works for the most part.
 
 Several shell programs exist. The default shell on Linux and OS X is [Bash][bash], that stands for _Bourne again shell_, and it was introduced in 1989 by Brian Fox as the GNU alternative to Stephen R. Bourne's original, long-time de facto, one and only [**sh**][sh].
 
@@ -45,6 +45,7 @@ Your terminal is a complex piece of software, but at its core is a
 
 
 [terminal]: https://en.wikipedia.org/wiki/Computer_terminal
+[bash]: https://en.wikipedia.org/wiki/Bash_(Unix_shell)
 [sh]: https://en.wikipedia.org/wiki/Bourne_shell
 [csh]: https://en.wikipedia.org/wiki/C_shell
 [ksh]: http://www.kornshell.com/
