@@ -3,8 +3,8 @@
 ## Contents
 1. [The Terminal Window](#the-terminal-window)
 2. [The Shell](#the-shell)
-3. [Read, eval, print and loop](#read-eval-print-and-loop)
-4. ...
+3. [Login/Non-Login + Interactive/Non-Interactive Shells][_
+4. [Read, eval, print and loop](#read-eval-print-and-loop)
 5. [Further Reading](#further-reading)
 
 
@@ -18,7 +18,7 @@ You can configure your terminal program to show you a different background color
 
 Briefly introduced in the last section, a terminal is short for terminal emulator in UNIX-speak. A terminal emulator typically has a graphical user interface and can manage multiple shell _sessions_ simultaneously, making it simple to switch between the shell and other running applications. The terminal emulator is also responsible for translating user input into _control sequences_ the shell can process.
 
-<kbd>←</kbd> → `\e[D` → _'backward-char'_ → move cursor to the left one character
+<kbd>←</kbd> → `\e[D` → _backward-char_ → move cursor to the left
 
 <sub>[Example](http://unix.stackexchange.com/a/4132/90327) by Gilles from [Unix & Linux Stack Exchange](http://unix.stackexchange.com/)</sub>
 
@@ -28,9 +28,12 @@ The shell is a program used to manipulate files and run other programs in UNIX. 
 
 When you open your terminal window, this is the terminal you see and interact with. Purists may find this definition imperfect, but it works for the most part.
 
-Several shell programs exist. The default shell on Linux and OS X is [Bash][bash], that stands for Bourne again shell, and it was introduced in 1989 by Brian Fox as the [GNU][gnu] free-software alternative to Stephen R. Bourne's original, long-time de facto, one and only [_sh_][sh].
+Several shell programs exist. The default shell on Linux and OS X is [Bash][bash], which stands for Bourne-again shell, and it was introduced in 1989 by Brian Fox as [GNU][gnu]'s free-software alternative to Stephen R. Bourne's long-time de facto, one and only [_sh_][sh].
 
-Other well-known shells, in no particular order, are [csh][csh], [ash][ash], [ksh], the very popular [zsh][zsh] and the leading star of this document, [Fish][fish], the friendly interactive shell. 
+Other well-known shells, are [ash][ash], [csh][csh], [ksh], the very popular [zsh][zsh] and the leading star of this document, [Fish][fish], the friendly interactive shell. 
+
+### Login/Non-Login + Interactive/Non-Interactive Shells
+
 
 ### Read, eval, print, and loop
 
