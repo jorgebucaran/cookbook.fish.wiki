@@ -6,7 +6,7 @@
 4. Further Reading
 
 ### Further Reading
-+ [Original article by Axel Liljencrantz, introducing the Fish shell in 2005][1]
++ [Introducing the Fish shell by Axel Liljencrantz ca. 2005][1]
 
 
 
