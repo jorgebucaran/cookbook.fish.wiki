@@ -16,17 +16,26 @@ The terminal is a dark and lugubrious place. This is not because of its mysterio
 
 You can configure your terminal program to show you a different background color if you like. On OS X, access your terminal settings by pressing <kbd>⌘</kbd>+<kbd>,</kbd> select the Profiles tab and modify the Background under _Colors & Effects_. On Linux, if you are using the Gnome Desktop Environment, you can press <kbd>Ctrl</kbd>+<kbd>E</kbd>+<kbd>O</kbd> to access your terminal profile settings directly. 
 
-Briefly introduced in the last section, a terminal is short for terminal emulator. A terminal emulator typically has a graphical user interface and lets you manage multiple shell _sessions_ as separate windows, making it simple to switch between other applications. The terminal emulator is also responsible for translating user input into _control sequences_ the shell is able process. When the shell receives these can convert these sequences into commands. 
+Briefly introduced in the last section, a terminal is short for terminal emulator. A terminal emulator typically has a graphical user interface and can manage multiple shell _sessions_ simultaneously, making it simple to switch between the shell and other running applications. The terminal emulator is also responsible for translating user input into _control sequences_ the shell is able to process.
 
-&nbsp;&nbsp;<kbd>Left</kbd> → `\e[D` → backward-char / move left
+<kbd>Left</kbd> → `\e[D` → move left
 
 <sub>[Example](http://unix.stackexchange.com/a/4132/90327) by Gilles from [Unix & Linux Stack Exchange](http://unix.stackexchange.com/)</sub>
 
 ### The Shell
 
-The shell is a program that can communicate with terminal independently from the terminal window. The shell is used to manipulate files and run other programs in the operating system. We will come back to this definition later, when we learn that _everything_ is a file in UNIX.
+The shell is a program used to manipulate files and run other programs in UNIX. The shell communicates with a terminal, for example, a remote server around the world or a virtual terminal like `/dev/tty`, which is how the operating system represents _your_ terminal. 
 
-It is often used interactively, via a terminal. Several Shell programs exist, Bash being arguably the most common used shell today. Other shells, in no particular order, includes Bourne Shell, C-shell, Dash, Tsch, Ksh, and the increasingly popular zsh. There are many more.
+When you open your terminal emulator, this is terminal the emulators connects to.
+
+![2](https://cloud.githubusercontent.com/assets/8317250/12390869/01b94b5a-be27-11e5-9f12-00f95b21495d.gif)
+
+
+This definition is not perfect, but it works for the most part.
+
+Several shell programs exist. The default shell on Linux and OS X is [Bash][bash], which stands for _Bourne again shell_, introduced in 1989 by Brian Fox as the GNU version of Stephen R. Bourne's original, long-time de facto UNIX shell `sh`.
+
+ Bash being arguably the most common used shell today. Other shells, in no particular order, includes Bourne Shell, C-shell, Dash, Tsch, Ksh, and the increasingly popular zsh. There are many more.
 
 The shell provides you with an interface to the UNIX system. It gathers input from you and executes programs based on that input. When a program finishes executing, it displays that program's output.
 
