@@ -36,7 +36,7 @@ Other well-known shells, are [ash][ash], [csh][csh], [ksh], the very popular [zs
 
 Shells can start in different modes. 
 
-+ **Interactive**, basically a read-eval-print loop or [REPL[repl], is the shell mode where you enter commands and the shell reads them producing some output. 
++ **Interactive**, basically a read-eval-print loop or [REPL][repl], is the shell mode where you enter commands and the shell reads them producing some output. 
 
 ![](https://cloud.githubusercontent.com/assets/8317250/12393121/fbe8a788-be36-11e5-84c6-e213ce899238.gif)
 
