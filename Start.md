@@ -1,4 +1,4 @@
-> [[Home]] ▸ **Intro**
+> [[Home]] ▸ Intro ▸ **Start**
 
 ## Contents
 1. [The Terminal Window](#the-terminal-window)
@@ -59,6 +59,11 @@ Shells can start in different modes.
 + [Why is a virtual terminal “virtual”, and what/why/where is the “real” terminal?][1]
 + [What is the exact difference between a 'terminal', a 'shell', a 'tty' and a 'console'?][2]
 + [Original article by Axel Liljencrantz, introducing the Fish shell in 2005][3]
+
+
+<p align=right>
+<strong><sub><a href="#">TOP</a></sub></strong>
+</p>
 
 
 [terminal]: https://en.wikipedia.org/wiki/Computer_terminal
