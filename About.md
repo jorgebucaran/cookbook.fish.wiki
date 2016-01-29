@@ -7,3 +7,5 @@ The purpose of this document is to introduce UNIX newcomers to the world of shel
 If you have any questions, comments and/or feedback you are welcome to create a [new issue](https://github.com/bucaran/taof/issues/new) or reach me directly at <mailto:j@bucaran.me>.
 
 
+
+![The Art of Fishing](https://cloud.githubusercontent.com/assets/8317250/12689265/19a88b08-c71f-11e5-86e3-d3dd0f1fddf1.png)
