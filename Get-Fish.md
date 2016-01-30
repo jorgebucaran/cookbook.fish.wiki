@@ -8,25 +8,21 @@ I don't run a dedicated Linux box, but I can get quickly up to speed using one f
 
 My virtual box is running GNU bash, but before I can even clone Fish from its [repository](https://github.com/fish-shell/fish-shell), I need Git and a few other tools and libraries. The following incantations will lead us to our destination.
 
-```bash
+
+```fish
 $ cat > fish-get
-sudo apt-get -y install git gettext autoconf ncurses-dev \
-    build-essential libncurses5-dev
+sudo apt-get -y install git gettext automake autoconf \
+    ncurses-dev build-essential libncurses5-dev
 
-FISH_SOURCE="src/fish"
-FISH_REMOTE="https://github.com/fish-shell/fish-shell"
-
-mkdir -p "${HOME}/src"
-git clone -q --depth 1 $FISH_REMOTE "${HOME}/${FISH_SOURCE}"
-cd "${HOME}/${FISH_SOURCE}"
+git clone -q --depth 1 https://github.com/fish-shell/fish-shell
+cd fish-shell
 autoreconf && ./configure --without-xsel
 make && sudo make install
-
 CTRL^D
 bash < fish-get
 ```
 
-See output **[here](https://dl.dropboxusercontent.com/content_link/bpPstNYitV82L2oxDox8L0KOccKG4tw3ZyJQ8njf9VxBrOkT2JFZIR7DhK5TVfGs/file)**.
+See output **[here](https://dl.dropboxusercontent.com/content_link/XPH1WY6NmqftBkxPwerXkzD0Jj2hQl5ZDfgiPmRZoGaIZsTuDGkQVBBPjZ9angIz/file)**.
 
 That's it, now run `fish` from the terminal and you will be ready to swim.
 
