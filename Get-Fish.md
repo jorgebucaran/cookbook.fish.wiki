@@ -16,7 +16,7 @@ sudo apt-get -y install git gettext automake autoconf \
 
 git clone -q --depth 1 https://github.com/fish-shell/fish-shell
 cd fish-shell
-autoreconf && ./configure --without-xsel
+autoreconf && ./configure
 make && sudo make install
 CTRL^D
 bash < fish-get
