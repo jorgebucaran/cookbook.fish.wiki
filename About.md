@@ -8,4 +8,4 @@ If you have any questions, comments and/or feedback you are welcome to create a 
 
 
 
-![The Art of Fishing](https://cloud.githubusercontent.com/assets/8317250/12689265/19a88b08-c71f-11e5-86e3-d3dd0f1fddf1.png)
+![The Art of Fishing](https://cloud.githubusercontent.com/assets/8317250/12692772/4d1107ca-c73f-11e5-8bd7-0ba2cad39c76.png)
