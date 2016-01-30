@@ -5,5 +5,5 @@
 <strong><sub>START</sub></strong>
 
 1. [[Requirements]]
-2. [[Intro]]
+2. [[Introduction]]
 3. [[Get Fish]]
