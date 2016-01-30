@@ -1,6 +1,6 @@
 
 
-> [[Home]] ▸ Start ▸ **Setup**
+> [[Home]] ▸ Start ▸ **Requirements**
 
 ## Contents
 1. [What do you need?](#what-do-you-need)
