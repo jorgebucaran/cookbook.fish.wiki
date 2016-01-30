@@ -1,6 +1,8 @@
 ## Contents
 
-1. Downloading Fish
+1. [Downloading Fish](#downloading-fish)
+
+## Downloading Fish
 
 ### Linux
 
