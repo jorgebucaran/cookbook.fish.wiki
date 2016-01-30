@@ -62,6 +62,11 @@ In the [next]() section, you will learn how to download and switch your default 
 + [What is the exact difference between a 'terminal', a 'shell', a 'tty' and a 'console'?][2]
 
 
+<p align=right>
+<strong><sub><a href="#">TOP</a></sub></strong>
+</p>
+
+
 [terminal]: https://en.wikipedia.org/wiki/Computer_terminal
 
 [gnu]: https://www.gnu.org/home.en.html
