@@ -4,11 +4,11 @@
 
 ### Linux
 
-I don't run a dedicated Linux box, but I can get quickly up to speed using one of the extremely convenient base boxes available for perusal at [Vagrantbox.es](http://www.vagrantbox.es/).
+I don't run a dedicated Linux box, but I can get quickly up to speed using one from the extremely convenient base boxes available for at [Vagrantbox.es](http://www.vagrantbox.es/).
 
-If you want to try Fish before installing it into your system, you can use the following method.
+If you want to try Fish before installing it into your system, you can use this method.
 
-Make sure to have installed [Vagrant]() and then carry on as follows:
+Be sure to have [Vagrant](https://www.vagrantup.com/downloads.html) installed and then carry on as follows:
 
 ```
 vagrant box add precise32 http://files.vagrantup.com/precise32.box
@@ -19,10 +19,9 @@ uname
 $ Linux
 ```
 
-![vagrant](https://cloud.githubusercontent.com/assets/8317250/12690727/f2366ed2-c728-11e5-8080-5ee0987cd47e.gif)
+![Vagrant Box Setup](https://cloud.githubusercontent.com/assets/8317250/12690727/f2366ed2-c728-11e5-8080-5ee0987cd47e.gif)
 
-
-And we're in! This box is running GNU bash so the next step is to download Fish.
+And we're in! This box is running GNU bash so the next step is to download and compile Fish.
 
 Before we can even clone Fish from its [repository](https://github.com/fish-shell/fish-shell), we need Git and a few other tools and libraries. The following incantations will lead you to our destination.
 
@@ -40,14 +39,25 @@ cd "${HOME}/${FISH_SOURCE}"
 autoreconf && ./configure --without-xsel
 make && sudo make install
 
-CTRL^C
+CTRL^D
 bash < fish-get
 ```
 
+![Compiling Fish on Linux](https://dl.dropboxusercontent.com/content_link/bpPstNYitV82L2oxDox8L0KOccKG4tw3ZyJQ8njf9VxBrOkT2JFZIR7DhK5TVfGs/file)
 
-2. Compiling Fish
-3. Switching to Fish
-4. Further Reading
+That's it, now run `fish` from the terminal and you will be ready to swim.
+
+```
+fish
+```
+
+![Start Fish](https://cloud.githubusercontent.com/assets/8317250/12692149/c70cac18-c736-11e5-8fa6-e035de2dcfd4.gif)
+
+
+### OS X
+
+2. Switching to Fish
+
 
 ### Further Reading
 + [Introducing the Fish shell by Axel Liljencrantz ca. 2005][1]
