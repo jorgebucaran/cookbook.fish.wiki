@@ -1,4 +1,4 @@
-> [[Home]] ▸ Start ▸ **Intro**
+> [[Home]] ▸ Start ▸ **Introduction**
 
 ## Contents
 1. [The Terminal Window](#the-terminal-window)
