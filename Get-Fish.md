@@ -6,7 +6,7 @@
 
 I don't run a dedicated Linux box, but I can get quickly up to speed using one from the extremely convenient base boxes available in [Vagrantbox.es](http://www.vagrantbox.es/).
 
-My virtual box is running GNU bash, but before I can even clone Fish from its [repository](https://github.com/fish-shell/fish-shell), I need Git and a few other tools and libraries. The following incantations will lead us to our destination.
+Before I can even clone Fish from its [repository](https://github.com/fish-shell/fish-shell), I need Git and a few other tools and libraries. The following incantations will lead us to our destination.
 
 
 ```fish
