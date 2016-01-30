@@ -43,7 +43,7 @@ CTRL^D
 bash < fish-get
 ```
 
-![Compiling Fish on Linux](https://dl.dropboxusercontent.com/content_link/bpPstNYitV82L2oxDox8L0KOccKG4tw3ZyJQ8njf9VxBrOkT2JFZIR7DhK5TVfGs/file)
+See output **[here](https://dl.dropboxusercontent.com/content_link/bpPstNYitV82L2oxDox8L0KOccKG4tw3ZyJQ8njf9VxBrOkT2JFZIR7DhK5TVfGs/file)**.
 
 That's it, now run `fish` from the terminal and you will be ready to swim.
 
