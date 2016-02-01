@@ -2,7 +2,7 @@
 
 1. [Downloading Fish](#downloading-fish)
   + [Linux](#linux)
-  + [OS X](#linux)
+  + [OS X](#os-x)
 2. [Switching Shells](#switching-shells)
 3. [Further Reading](#further-reading)
 
