@@ -22,7 +22,15 @@ CTRL^D
 bash < fish-get
 ```
 
-That's it, now run `fish` from the terminal and you will be ready to swim.
+Let's break this down into more digestable chunks. 
+
+The first line `cat > fish-get` redirects `cat(1)`'s output into `fish-get`, an aptly named new file we will create to store our download / compile script. Using `cat` this way, the terminal will begin collecting input interactively, i.e, it will block until we press <kbd>CTRL^D</kbd> or <kbd>CTRL^C</kbd>. 
+
+The next spell must look familiar if you are a Linux user, if you are not sure, you can read more about APT [here](https://en.wikipedia.org/wiki/Advanced_Packaging_Tool).
+
+Then, we Git clone the Fish Shell repository and basically follow the recommended install [instructions](https://github.com/fish-shell/fish-shell/blob/master/README.md#autotools-build) after that.
+
+That's it, you should be able to run `fish` from the terminal and you will be ready to swim.
 
 ```
 fish
@@ -32,6 +40,15 @@ fish
 
 
 ### OS X
+
+While it is entirely possible to clone and compile Fish yourself on OS X too, we are much better off using [`brew`](http://brew.sh/) to do the grunt work for us.
+
+```fish
+brew install fish
+```
+
+We are done.
+
 
 2. Switching to Fish
 
