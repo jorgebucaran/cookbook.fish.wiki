@@ -6,7 +6,7 @@
 
 ### Linux
 
-Before we can even clone Fish from its [repository](https://github.com/fish-shell/fish-shell), I need Git and a few other tools and libraries. The following incantations will lead us to our destination.
+Before we can clone Fish from its [repository](https://github.com/fish-shell/fish-shell), we need Git and a few other tools and libraries. The following incantations will lead us to our destination.
 
 
 ```fish
