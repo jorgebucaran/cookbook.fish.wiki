@@ -24,8 +24,6 @@ CTRL^D
 bash < fish-get
 ```
 
-See output **[here](https://dl.dropboxusercontent.com/content_link/XPH1WY6NmqftBkxPwerXkzD0Jj2hQl5ZDfgiPmRZoGaIZsTuDGkQVBBPjZ9angIz/file)**.
-
 That's it, now run `fish` from the terminal and you will be ready to swim.
 
 ```
