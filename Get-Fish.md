@@ -1,8 +1,8 @@
 ## Contents
 
 1. [Downloading Fish](#downloading-fish)
-  1.1. [Linux](#linux)
-  1.2. [OS X](#linux)
+  + [Linux](#linux)
+  + [OS X](#linux)
 2. [Switching Shells](#switching-shells)
 3. [Further Reading](#further-reading)
 
